@@ -1,0 +1,95 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-in-the-hero-section-frontend-src-components-hero-tsx-update-the-body-copy-to-include-the-phrases-we-understand-the-trauma-you-are-going-through-and-two-key-advocates-at-no-cost-to-you-as-part-of-the-descriptive-paragraph-beneath-the-headline-integrate-these-naturally-into-the-existing-copy-while-preserving-the-overall-tone-and-playfair-display-montserrat-typography",
+      "featureTitle": "In the Hero section (frontend/src/components/Hero.tsx), update the body copy to include the phrases 'We understand the trauma you are going through...' and 'Two key advocates at no cost to you' as part of the descriptive paragraph beneath the headline. Integrate these naturally into the existing copy while preserving the overall tone and Playfair Display / Montserrat typography.",
+      "files": [
+        "frontend/src/components/Hero.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-in-the-what-sets-us-apart-section-frontend-src-components-whatsetsusapart-tsx-expand-the-description-for-column-3-public-adjuster-paid-by-us-and-column-4-certified-lab-report-with-specific-benefit-details-column-3-should-mention-that-the-public-adjuster-works-on-the-client-s-behalf-is-paid-entirely-by-salem-steamer-and-advocates-for-maximum-insurance-recovery-column-4-should-clarify-that-salem-steamer-scientifically-analyzes-post-remediation-samples-and-provides-a-certified-lab-report-confirming-remediation-success-giving-clients-documented-proof",
+      "featureTitle": "In the 'What Sets Us Apart' section (frontend/src/components/WhatSetsUsApart.tsx), expand the description for column 3 (Public Adjuster — Paid by Us) and column 4 (Certified Lab Report) with specific benefit details. Column 3 should mention that the public adjuster works on the client's behalf, is paid entirely by Salem Steamer, and advocates for maximum insurance recovery. Column 4 should clarify that Salem Steamer scientifically analyzes post-remediation samples and provides a certified lab report confirming remediation success, giving clients documented proof.",
+      "files": [
+        "frontend/src/components/WhatSetsUsApart.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-in-the-credentials-bar-frontend-src-components-credentialsbar-tsx-replace-the-existing-svg-icons-with-thinner-minimalist-thin-stroke-versions-reduce-icon-stroke-weight-to-approximately-1-1-5px-and-remove-any-fills-so-each-icon-reads-as-an-outline-line-illustration-this-applies-to-all-five-icons-iicrc-certified-fully-licensed-fully-insured-300-five-star-reviews-and-established-2003-keep-icons-monochromatic-black-dark-gray-only",
+      "featureTitle": "In the Credentials Bar (frontend/src/components/CredentialsBar.tsx), replace the existing SVG icons with thinner, minimalist thin-stroke versions. Reduce icon stroke weight to approximately 1–1.5px and remove any fills, so each icon reads as an outline/line illustration. This applies to all five icons: IICRC Certified, Fully Licensed, Fully Insured, 300+ Five-Star Reviews, and Established 2003. Keep icons monochromatic (black/dark gray only).",
+      "files": [
+        "frontend/src/components/CredentialsBar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-in-the-salem-steamer-method-section-frontend-src-components-salemsteamermethod-tsx-increase-the-line-height-of-the-small-descriptive-text-rendered-below-each-of-the-four-step-labels-assessment-restoration-documentation-client-assurance-set-line-height-to-at-least-1-7-1-8-e-g-tailwind-class-leading-relaxed-or-leading-loose-to-improve-readability-and-give-the-section-a-more-refined-open-feel",
+      "featureTitle": "In the Salem Steamer Method section (frontend/src/components/SalemSteamerMethod.tsx), increase the line height of the small descriptive text rendered below each of the four step labels (Assessment, Restoration, Documentation, Client Assurance). Set line height to at least 1.7–1.8 (e.g., Tailwind class 'leading-relaxed' or 'leading-loose') to improve readability and give the section a more refined, open feel.",
+      "files": [
+        "frontend/src/components/SalemSteamerMethod.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-in-the-discretion-legacy-section-frontend-src-components-discretionlegacy-tsx-wrap-the-ask-about-our-discretion-premium-text-in-a-styled-call-out-box-the-call-out-box-should-have-a-visible-border-e-g-1-2px-solid-in-silver-c0c0c0-or-deep-navy-1a2b3c-subtle-padding-and-optionally-a-very-light-background-tint-it-should-visually-stand-apart-from-the-surrounding-paragraph-text-as-a-distinct-highlighted-element-consistent-with-the-luxury-aesthetic",
+      "featureTitle": "In the Discretion & Legacy section (frontend/src/components/DiscretionLegacy.tsx), wrap the 'Ask About Our Discretion Premium.' text in a styled call-out box. The call-out box should have a visible border (e.g., 1–2px solid in Silver #C0C0C0 or Deep Navy #1A2B3C), subtle padding, and optionally a very light background tint. It should visually stand apart from the surrounding paragraph text as a distinct highlighted element, consistent with the luxury aesthetic.",
+      "files": [
+        "frontend/src/components/DiscretionLegacy.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

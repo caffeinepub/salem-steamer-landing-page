@@ -1,0 +1,86 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-03-02T13:57:19.031Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 5,
+    "implemented": 5,
+    "items": [
+      {
+        "id": "REQ-11",
+        "summary": "In the Hero section (frontend/src/components/Hero.tsx), update the body copy to include the phrases 'We understand the trauma you are going through...' and 'Two key advocates at no cost to you' as part of the descriptive paragraph beneath the headline. Integrate these naturally into the existing copy while preserving the overall tone and Playfair Display / Montserrat typography.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Hero.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Hero.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "In the 'What Sets Us Apart' section (frontend/src/components/WhatSetsUsApart.tsx), expand the description for column 3 (Public Adjuster — Paid by Us) and column 4 (Certified Lab Report) with specific benefit details. Column 3 should mention that the public adjuster works on the client's behalf, is paid entirely by Salem Steamer, and advocates for maximum insurance recovery. Column 4 should clarify that Salem Steamer scientifically analyzes post-remediation samples and provides a certified lab report confirming remediation success, giving clients documented proof.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/WhatSetsUsApart.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/WhatSetsUsApart.tsx"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "In the Credentials Bar (frontend/src/components/CredentialsBar.tsx), replace the existing SVG icons with thinner, minimalist thin-stroke versions. Reduce icon stroke weight to approximately 1–1.5px and remove any fills, so each icon reads as an outline/line illustration. This applies to all five icons: IICRC Certified, Fully Licensed, Fully Insured, 300+ Five-Star Reviews, and Established 2003. Keep icons monochromatic (black/dark gray only).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/CredentialsBar.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/CredentialsBar.tsx"
+        ]
+      },
+      {
+        "id": "REQ-14",
+        "summary": "In the Salem Steamer Method section (frontend/src/components/SalemSteamerMethod.tsx), increase the line height of the small descriptive text rendered below each of the four step labels (Assessment, Restoration, Documentation, Client Assurance). Set line height to at least 1.7–1.8 (e.g., Tailwind class 'leading-relaxed' or 'leading-loose') to improve readability and give the section a more refined, open feel.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/SalemSteamerMethod.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/SalemSteamerMethod.tsx"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "In the Discretion & Legacy section (frontend/src/components/DiscretionLegacy.tsx), wrap the 'Ask About Our Discretion Premium.' text in a styled call-out box. The call-out box should have a visible border (e.g., 1–2px solid in Silver #C0C0C0 or Deep Navy #1A2B3C), subtle padding, and optionally a very light background tint. It should visually stand apart from the surrounding paragraph text as a distinct highlighted element, consistent with the luxury aesthetic.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/DiscretionLegacy.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/DiscretionLegacy.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/CredentialsBar.tsx",
+    "frontend/src/components/DiscretionLegacy.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/SalemSteamerMethod.tsx",
+    "frontend/src/components/WhatSetsUsApart.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

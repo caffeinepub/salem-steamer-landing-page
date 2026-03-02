@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Landing page for Salem Steamer, a luxury property restoration/remediation company. Deep Navy (#1A2B3C) or Charcoal Gray (#333333) primary color, white/off-white background, Playfair Display headings, Montserrat/Lato body text. 8 sections: Header with nav + emergency CTA, Hero with estate background + overlay, Credentials bar with monochromatic icons, 4-column 'What Sets Us Apart' grid, Salem Steamer Method flowchart, Discretion & Legacy section, FAQ accordion, and Footer. Never use the word 'Cleaning' — always 'Restoration' or 'Remediation'.",
+  "architectural_notes": [
+    "Color palette: Primary #333333 or #1A2B3C, Accent #C0C0C0, Background #FFFFFF or #F9F9F9",
+    "Typography: Playfair Display (Serif) for headings, Montserrat or Lato (Sans-serif) for body",
+    "Never use the word 'Cleaning' — always use 'Restoration' or 'Remediation'",
+    "No hype language — no 'Limited Time Offer' or 'Flash Sale' elements",
+    "All credential icons must be monochromatic (black or gray only)",
+    "Use dark overlay (40-60% opacity) on all background images for text readability",
+    "All images should maintain a consistent monochrome/dark tone throughout"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-apply-global-design-tokens-across-the-entire-application-primary-color-deep-navy-1a2b3c-accent-silver-c0c0c0-background-pure-white-ffffff-or-off-white-f9f9f9-use-playfair-display-serif-for-all-headings-and-montserrat-or-lato-sans-serif-for-all-body-text-never-use-the-word-cleaning-anywhere-on-the-site-always-use-restoration-or-remediation-no-promotional-hype-copy-no-limited-time-offer-flash-sale-etc",
+      "title": "Apply global design tokens across the entire application: Primary color Deep Navy (#1A2B3C), accent Silver (#C0C0C0), background pure white (#FFFFFF) or off-white (#F9F9F9). Use Playfair Display (serif) for all headings and Montserrat or Lato (sans-serif) for all body text. Never use the word 'Cleaning' anywhere on the site — always use 'Restoration' or 'Remediation'. No promotional hype copy (no 'Limited Time Offer', 'Flash Sale', etc.).",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-sticky-header-navigation-bar-with-salem-steamer-logo-text-based-clean-and-minimal-on-the-left-navigation-links-home-services-discretion-about-contact-on-the-right-and-a-cta-button-labeled-emergency-571-344-3837-styled-in-dark-gray-or-navy-blue",
+      "title": "Build a sticky Header/Navigation bar with: Salem Steamer logo (text-based, clean and minimal) on the left; navigation links (Home, Services, Discretion, About, Contact) on the right; and a CTA button labeled 'Emergency: 571-344-3837' styled in Dark Gray or Navy Blue.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-hero-section-using-the-generated-luxury-estate-twilight-background-image-hero-estate-dim-1920x1080-png-with-a-black-overlay-at-40-60-opacity-display-the-headline-elite-expertise-for-every-property-from-historic-estates-to-modern-condos-in-large-white-playfair-display-font-below-the-headline-add-3-4-lines-of-body-copy-describing-elite-property-restoration-for-high-end-clients-include-two-cta-buttons-primary-request-a-private-consultation-and-secondary-view-our-standards",
+      "title": "Build a Hero section using the generated luxury estate twilight background image (hero-estate.dim_1920x1080.png) with a black overlay at 40–60% opacity. Display the headline 'Elite Expertise for Every Property, From Historic Estates to Modern Condos.' in large white Playfair Display font. Below the headline, add 3–4 lines of body copy describing elite property restoration for high-end clients. Include two CTA buttons: primary 'Request a Private Consultation' and secondary 'View Our Standards'.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-credentials-bar-a-narrow-white-or-light-gray-strip-directly-below-the-hero-section-displaying-5-monochromatic-black-gray-only-icons-with-labels-iicrc-certified-fully-licensed-fully-insured-300-five-star-reviews-established-2003-use-svg-or-inline-icons-no-colored-logos",
+      "title": "Build a Credentials Bar — a narrow white or light gray strip directly below the hero section — displaying 5 monochromatic (black/gray only) icons with labels: IICRC Certified, Fully Licensed, Fully Insured, 300+ Five-Star Reviews, Established 2003. Use SVG or inline icons; no colored logos.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-what-sets-us-apart-section-with-a-clean-4-column-grid-each-column-contains-a-small-monochromatic-icon-and-a-headline-with-brief-supporting-description-1-white-glove-service-icon-of-professional-gloves-uniform-2-technical-expertise-icon-of-microscope-or-gear-3-public-adjuster-paid-by-us-icon-of-shield-or-document-visually-highlighted-emphasized-4-certified-lab-report-icon-of-test-tube-or-lab-report",
+      "title": "Build a 'What Sets Us Apart' section with a clean 4-column grid. Each column contains a small monochromatic icon and a headline with brief supporting description: (1) White-Glove Service — icon of professional gloves/uniform; (2) Technical Expertise — icon of microscope or gear; (3) Public Adjuster (Paid by Us) — icon of shield or document, visually highlighted/emphasized; (4) Certified Lab Report — icon of test tube or lab report.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-salem-steamer-method-process-section-with-a-light-gray-f4f4f4-background-display-the-headline-the-salem-steamer-method-followed-by-a-horizontal-flowchart-showing-4-steps-connected-by-arrows-1-assessment-2-restoration-3-documentation-4-client-assurance-below-the-flowchart-add-small-text-built-on-standardized-operating-procedures-use-the-generated-technician-with-equipment-image-method-technician-dim-1200x600-png-as-a-supporting-visual",
+      "title": "Build 'The Salem Steamer Method' process section with a light gray (#F4F4F4) background. Display the headline 'The Salem Steamer Method.' followed by a horizontal flowchart showing 4 steps connected by arrows: 1. Assessment → 2. Restoration → 3. Documentation → 4. Client Assurance. Below the flowchart, add small text: 'Built on standardized operating procedures.' Use the generated technician-with-equipment image (method-technician.dim_1200x600.png) as a supporting visual.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-discretion-legacy-section-with-a-two-column-layout-one-side-containing-a-large-block-of-text-including-the-founder-quote-salem-steamer-can-operate-with-the-discretion-of-a-private-trust-ahmed-salem-and-bold-text-ask-about-our-discretion-premium-the-other-side-featuring-the-generated-unmarked-black-suv-gate-image-discretion-vehicle-dim-1200x800-png-with-a-subtle-dark-overlay",
+      "title": "Build a 'Discretion & Legacy' section with a two-column layout: one side containing a large block of text including the founder quote 'Salem Steamer can operate with the discretion of a private trust...' — Ahmed Salem, and bold text 'Ask About Our Discretion Premium.'; the other side featuring the generated unmarked black SUV / gate image (discretion-vehicle.dim_1200x800.png) with a subtle dark overlay.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-faq-accordion-section-with-5-questions-rendered-as-collapsible-dropdown-items-use-the-following-placeholder-questions-to-be-populated-from-the-brief-1-what-types-of-properties-do-you-service-2-are-you-iicrc-certified-3-how-do-you-handle-discretion-for-high-profile-clients-4-do-you-work-with-insurance-providers-5-what-is-your-emergency-response-time-each-item-expands-on-click-to-reveal-the-answer",
+      "title": "Build a FAQ accordion section with 5 questions rendered as collapsible dropdown items. Use the following placeholder questions (to be populated from the brief): (1) What types of properties do you service? (2) Are you IICRC certified? (3) How do you handle discretion for high-profile clients? (4) Do you work with insurance providers? (5) What is your emergency response time? Each item expands on click to reveal the answer.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-footer-with-three-columns-left-salem-steamer-logo-and-tagline-protecting-your-legacy-since-2003-center-contact-info-address-and-phone-number-571-344-3837-right-minimal-social-media-links-icons-only-add-a-full-width-bottom-strip-with-text-24-7-emergency-response-available",
+      "title": "Build a Footer with three columns: Left — Salem Steamer logo and tagline 'Protecting Your Legacy since 2003.'; Center — contact info (address and phone number 571-344-3837); Right — minimal social media links (icons only). Add a full-width bottom strip with text '24/7 Emergency Response Available.'",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-generated-images-as-static-assets-from-frontend-public-assets-generated-reference-them-in-the-hero-salem-steamer-method-and-discretion-legacy-sections-respectively",
+      "title": "Render all generated images as static assets from frontend/public/assets/generated/. Reference them in the Hero, Salem Steamer Method, and Discretion & Legacy sections respectively.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-hero-section-frontend-src-components-hero-tsx-update-the-body-copy-to-include-the-phrases-we-understand-the-trauma-you-are-going-through-and-two-key-advocates-at-no-cost-to-you-as-part-of-the-descriptive-paragraph-beneath-the-headline-integrate-these-naturally-into-the-existing-copy-while-preserving-the-overall-tone-and-playfair-display-montserrat-typography",
+      "title": "In the Hero section (frontend/src/components/Hero.tsx), update the body copy to include the phrases 'We understand the trauma you are going through...' and 'Two key advocates at no cost to you' as part of the descriptive paragraph beneath the headline. Integrate these naturally into the existing copy while preserving the overall tone and Playfair Display / Montserrat typography.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-what-sets-us-apart-section-frontend-src-components-whatsetsusapart-tsx-expand-the-description-for-column-3-public-adjuster-paid-by-us-and-column-4-certified-lab-report-with-specific-benefit-details-column-3-should-mention-that-the-public-adjuster-works-on-the-client-s-behalf-is-paid-entirely-by-salem-steamer-and-advocates-for-maximum-insurance-recovery-column-4-should-clarify-that-salem-steamer-scientifically-analyzes-post-remediation-samples-and-provides-a-certified-lab-report-confirming-remediation-success-giving-clients-documented-proof",
+      "title": "In the 'What Sets Us Apart' section (frontend/src/components/WhatSetsUsApart.tsx), expand the description for column 3 (Public Adjuster — Paid by Us) and column 4 (Certified Lab Report) with specific benefit details. Column 3 should mention that the public adjuster works on the client's behalf, is paid entirely by Salem Steamer, and advocates for maximum insurance recovery. Column 4 should clarify that Salem Steamer scientifically analyzes post-remediation samples and provides a certified lab report confirming remediation success, giving clients documented proof.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-credentials-bar-frontend-src-components-credentialsbar-tsx-replace-the-existing-svg-icons-with-thinner-minimalist-thin-stroke-versions-reduce-icon-stroke-weight-to-approximately-1-1-5px-and-remove-any-fills-so-each-icon-reads-as-an-outline-line-illustration-this-applies-to-all-five-icons-iicrc-certified-fully-licensed-fully-insured-300-five-star-reviews-and-established-2003-keep-icons-monochromatic-black-dark-gray-only",
+      "title": "In the Credentials Bar (frontend/src/components/CredentialsBar.tsx), replace the existing SVG icons with thinner, minimalist thin-stroke versions. Reduce icon stroke weight to approximately 1–1.5px and remove any fills, so each icon reads as an outline/line illustration. This applies to all five icons: IICRC Certified, Fully Licensed, Fully Insured, 300+ Five-Star Reviews, and Established 2003. Keep icons monochromatic (black/dark gray only).",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-salem-steamer-method-section-frontend-src-components-salemsteamermethod-tsx-increase-the-line-height-of-the-small-descriptive-text-rendered-below-each-of-the-four-step-labels-assessment-restoration-documentation-client-assurance-set-line-height-to-at-least-1-7-1-8-e-g-tailwind-class-leading-relaxed-or-leading-loose-to-improve-readability-and-give-the-section-a-more-refined-open-feel",
+      "title": "In the Salem Steamer Method section (frontend/src/components/SalemSteamerMethod.tsx), increase the line height of the small descriptive text rendered below each of the four step labels (Assessment, Restoration, Documentation, Client Assurance). Set line height to at least 1.7–1.8 (e.g., Tailwind class 'leading-relaxed' or 'leading-loose') to improve readability and give the section a more refined, open feel.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-discretion-legacy-section-frontend-src-components-discretionlegacy-tsx-wrap-the-ask-about-our-discretion-premium-text-in-a-styled-call-out-box-the-call-out-box-should-have-a-visible-border-e-g-1-2px-solid-in-silver-c0c0c0-or-deep-navy-1a2b3c-subtle-padding-and-optionally-a-very-light-background-tint-it-should-visually-stand-apart-from-the-surrounding-paragraph-text-as-a-distinct-highlighted-element-consistent-with-the-luxury-aesthetic",
+      "title": "In the Discretion & Legacy section (frontend/src/components/DiscretionLegacy.tsx), wrap the 'Ask About Our Discretion Premium.' text in a styled call-out box. The call-out box should have a visible border (e.g., 1–2px solid in Silver #C0C0C0 or Deep Navy #1A2B3C), subtle padding, and optionally a very light background tint. It should visually stand apart from the surrounding paragraph text as a distinct highlighted element, consistent with the luxury aesthetic.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Header with logo, nav menu (Home, Services, Discretion, About, Contact), and emergency CTA button (571-344-3837)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Hero section with luxury estate background image, dark overlay, headline, sub-headline, and two CTA buttons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Credentials bar with 5 monochromatic icons: IICRC Certified, Fully Licensed, Fully Insured, 300+ Five-Star Reviews, Established 2003",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "4-column 'What Sets Us Apart' grid with icons for White-Glove Service, Technical Expertise, Public Adjuster (highlighted), Certified Lab Report",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Salem Steamer Method process section with light gray background and 4-step flowchart (Assessment → Restoration → Documentation → Client Assurance)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Discretion & Legacy section with unmarked black car/gate image, founder quote, and 'Ask About Our Discretion Premium' bold text",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "FAQ accordion section with 5 dropdown questions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Footer with logo/tagline, contact info, social links, and '24/7 Emergency Response Available' notice",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Hero section: Add 'We understand the trauma you are going through...' and 'Two key advocates at no cost to you' to the hero body copy",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "What Sets Us Apart: Expand Public Adjuster (col 3) and Certified Lab Report (col 4) with more detail from the brief, e.g. 'scientifically analyze post-remediation samples'",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Credentials bar: Make icons more minimalist with thin stroke style for a more luxurious feel",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Salem Steamer Method: Increase line height on the small descriptive text below each step for better readability",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Discretion section: Wrap 'Ask About Our Discretion Premium' in a call-out box or bordered highlight element",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Salem Steamer Landing Page",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

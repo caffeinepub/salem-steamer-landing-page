@@ -1,0 +1,93 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Content, typography, and visual refinements across Hero, What Sets Us Apart, Credentials, Method, and Discretion sections",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "summary": "Update Hero section body copy to include trauma acknowledgment and two-advocate value proposition while preserving typography and tone",
+      "acceptanceCriteria": [
+        "The hero body copy visibly contains the phrase 'We understand the trauma you are going through...'",
+        "The hero body copy visibly contains the phrase 'Two key advocates at no cost to you'",
+        "The existing headline and CTA buttons remain unchanged",
+        "Typography and overlay styling are unaffected"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Update the descriptive paragraph beneath the headline to naturally integrate the phrases 'We understand the trauma you are going through...' and 'Two key advocates at no cost to you' while maintaining the existing Playfair Display / Montserrat typography, overlay styling, and tone. Ensure the headline and CTA buttons remain unchanged."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Expand benefit descriptions for column 3 (Public Adjuster) and column 4 (Certified Lab Report) with detailed client value propositions",
+      "acceptanceCriteria": [
+        "Column 3 description references the public adjuster being paid by Salem Steamer and advocating for the client's insurance claim",
+        "Column 4 description references scientifically analyzing post-remediation samples and providing a certified lab report",
+        "The visual highlight on column 3 (Public Adjuster) is preserved",
+        "All four columns remain in the same grid layout with no layout regressions"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhatSetsUsApart.tsx",
+          "operation": "modify",
+          "description": "Expand the description text for column 3 (Public Adjuster — Paid by Us) to clarify that the public adjuster works on the client's behalf, is paid entirely by Salem Steamer, and advocates for maximum insurance recovery. Expand column 4 (Certified Lab Report) to mention that Salem Steamer scientifically analyzes post-remediation samples and provides a certified lab report confirming remediation success as documented proof. Preserve the existing visual highlight on column 3 and the four-column grid layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Replace credential icon SVGs with thin-stroke minimalist outline versions to achieve a luxury aesthetic",
+      "acceptanceCriteria": [
+        "All five credential icons use thin-stroke (outline-only) SVG style with no filled shapes",
+        "Stroke weight visually reads as light/luxury (≈1–1.5px at display size)",
+        "Icons remain monochromatic (black or dark gray, no color)",
+        "Labels beneath each icon are unchanged",
+        "Credentials bar layout and spacing are unaffected"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CredentialsBar.tsx",
+          "operation": "modify",
+          "description": "Replace all five existing SVG icons (IICRC Certified, Fully Licensed, Fully Insured, 300+ Five-Star Reviews, Established 2003) with thin-stroke (outline-only) versions having a stroke weight of approximately 1–1.5px at display size. Remove any filled shapes so each icon reads as a minimalist line illustration. Keep all icons monochromatic (black or dark gray only). Preserve existing labels, layout, and spacing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Increase line height for step descriptions in Salem Steamer Method section to improve readability and refinement",
+      "acceptanceCriteria": [
+        "The descriptive text beneath each step label has a line height of at least 1.7 (leading-relaxed or greater in Tailwind)",
+        "The change applies to all four step description texts",
+        "Step labels, icons, arrows, and overall section layout are unaffected"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SalemSteamerMethod.tsx",
+          "operation": "modify",
+          "description": "Increase the line height of the small descriptive text rendered below each of the four step labels (Assessment, Restoration, Documentation, Client Assurance) to at least 1.7–1.8 by applying Tailwind's 'leading-relaxed' or 'leading-loose' class. Ensure step labels, icons, arrows, and overall section layout remain unchanged."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Wrap 'Ask About Our Discretion Premium.' text in a styled call-out box with visible border to visually highlight the offering",
+      "acceptanceCriteria": [
+        "The 'Ask About Our Discretion Premium.' text is enclosed in a bordered call-out box or highlighted container element",
+        "The box has visible padding and a border in Silver (#C0C0C0) or Deep Navy (#1A2B3C)",
+        "The call-out visually separates from the surrounding body text",
+        "The founder quote and other section text remain unaffected",
+        "The overall two-column layout and vehicle image are unchanged"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/DiscretionLegacy.tsx",
+          "operation": "modify",
+          "description": "Wrap the 'Ask About Our Discretion Premium.' text in a styled call-out box with a visible border (1–2px solid in Silver #C0C0C0 or Deep Navy #1A2B3C), subtle padding, and optionally a very light background tint. The call-out should visually stand apart from the surrounding paragraph text as a distinct highlighted element consistent with the luxury aesthetic. Preserve the founder quote, overall two-column layout, and vehicle image at frontend/public/assets/generated/discretion-vehicle.dim_1200x800.png."
+        }
+      ]
+    }
+  ]
+}
